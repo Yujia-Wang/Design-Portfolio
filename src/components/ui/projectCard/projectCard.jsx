@@ -1,4 +1,4 @@
-import "./ProjectCard.css";
+import "./projectCard.css";
 
 import { Link } from "react-router-dom";
 
