@@ -1,0 +1,17 @@
+.project-section-container {
+    display: flex;
+    width: 100%;
+    margin: var(--spacing-24) 0;
+    padding: var(--spacing-48);
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    align-self: stretch;
+    gap: var(--spacing-48);
+    border-radius: var(--radius-20);
+    background: var(--color-semantic-background-secondary);
+}
+
+.project-section-title {
+    color: var(--color-semantic-text-accent);
+}

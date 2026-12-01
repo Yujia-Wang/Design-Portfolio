@@ -1,0 +1,24 @@
+.button-back {
+    display: inline-flex;
+    padding: var(--spacing-8) var(--spacing-16) var(--spacing-8) var(--spacing-12);
+    align-items: center;
+    gap: var(--spacing-12);
+    height: var(--size-40);
+    border-radius: var(--radius-8);
+    border: var(--size-1) solid var(--color-component-button-secondary-border);
+    color: var(--color-component-button-secondary-text);
+    cursor: pointer;
+}
+
+.button-back-icon {
+    width: var(--size-24);
+    height: var(--size-24);
+}
+
+.button-back:hover {
+    background-color: var(--color-component-button-secondary-background-hover);
+}
+
+.button-back:focus {
+    outline: var(--size-4) solid var(--color-component-button-secondary-focus);
+}

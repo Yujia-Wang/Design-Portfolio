@@ -1,0 +1,19 @@
+.two-column-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    gap: var(--spacing-48);
+    align-items: start;
+}
+
+.two-column-left {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-24);
+}
+
+.two-column-right {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-24);
+}

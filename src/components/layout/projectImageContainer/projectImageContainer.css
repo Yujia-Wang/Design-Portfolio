@@ -1,0 +1,17 @@
+.project-image-container {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-image {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-20);
+}
+
+.no-rounded-corners {
+    border-radius: 0;
+}

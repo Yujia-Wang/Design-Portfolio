@@ -1,0 +1,23 @@
+.project-header-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 100%;
+    padding: var(--spacing-24) 0;
+    align-items: center;
+}
+
+.project-header-left {
+    justify-self: start;
+}
+
+.project-header-center {
+    justify-self: center;
+}
+
+.project-header-right {
+    justify-self: end;
+}
+
+.project-header-title {
+    color: var(--color-semantic-text-primary);
+}

@@ -1,0 +1,14 @@
+.dataset-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-8);
+}
+
+.dataset-tags-container {
+    display: flex;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: var(--spacing-4);
+    flex-wrap: wrap;
+}

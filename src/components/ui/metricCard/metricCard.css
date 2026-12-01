@@ -1,0 +1,44 @@
+.metric-card-container {
+    display: flex;
+    padding: var(--spacing-24);
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: var(--spacing-24);
+    border-radius: var(--radius-20);
+    background: var(--color-component-card-background);
+    grid-row: span 1;
+    grid-column: span 1;
+}
+
+.metric-card-value {
+    color: var(--color-semantic-text-accent);
+}
+
+.metric-card-max {
+    padding-left: var(--spacing-12);
+    color: var(--color-semantic-text-secondary);
+}
+
+.metric-card-progress-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-12);
+    align-self: stretch;
+}
+
+.metric-card-progress-info-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+}
+
+.metric-card-progress-label {
+    color: var(--color-semantic-text-secondary);
+}
+
+.metric-card-progress-value {
+    color: var(--color-semantic-text-accent);
+}

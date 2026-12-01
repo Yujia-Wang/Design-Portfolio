@@ -1,0 +1,88 @@
+.fun-filter-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-12);
+}
+
+.fun-filter-button-group {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-20);
+    flex-wrap: wrap;
+}
+
+.fun-filter-icon-button {
+    width: var(--size-48);
+    height: var(--size-48);
+    display: inline-flex;
+    padding: var(--spacing-12);
+    justify-content: center;
+    align-items: center;
+    border-radius: var(--radius-8);
+    border: var(--size-1) solid var(--color-component-button-secondary-border);
+    background: none;
+    cursor: pointer;
+}
+
+.fun-filter-icon {
+    width: var(--size-24);
+    height: var(--size-24);
+    flex-shrink: 0;
+}
+
+.fun-filter-icon-button:hover {
+    background-color: var(--color-component-button-secondary-background-hover);
+}
+
+.fun-filter-icon-button:focus {
+    outline: var(--size-4) solid var(--color-component-button-secondary-focus);
+}
+
+.fun-filter-icon-button.active {
+    border: var(--size-2) solid var(--color-component-button-secondary-active-border);
+}
+
+.fun-filter-color-button {
+    width: var(--size-48);
+    height: var(--size-48);
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    border: none;
+    border-radius: var(--radius-8);
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.fun-filter-color {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.fun-filter-color-button:hover .fun-filter-color-pointer {
+    display: block;
+    width: var(--size-16);
+    height: var(--size-16);
+    border-radius: var(--radius-100);
+    background: var(--color-semantic-background-primary);
+}
+
+.fun-filter-color-button:focus {
+    outline: var(--size-4) solid var(--color-component-button-secondary-focus);
+}
+
+.fun-filter-color-button.active {
+    border: var(--size-2) solid var(--color-component-button-secondary-active-border);
+}
+
+.fun-filter-color-button.active .fun-filter-color {
+    width: var(--size-40);
+    height: var(--size-40);
+    border-radius: var(--radius-4);
+}

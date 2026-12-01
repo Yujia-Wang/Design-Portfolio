@@ -1,0 +1,75 @@
+.text-block-normal-emphasis-container {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-8);
+}
+
+.text-block-normal-emphasis-label-container {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-4);
+    align-self: stretch;
+}
+
+.text-block-normal-emphasis-label {
+    color: var(--color-semantic-text-accent);
+}
+
+.text-block-medium-emphasis-container {
+    display: flex;
+    width: 100%;
+    padding: var(--spacing-12) var(--spacing-16);
+    align-items: center;
+    gap: var(--spacing-12);
+    border-radius: var(--radius-8);
+    background: var(--color-semantic-background-primary);
+}
+
+.text-blobk-medium-emphasis-decoration {
+    color: var(--color-semantic-text-accent);
+}
+
+.text-block-strong-emphasis-container {
+    display: flex;
+    width: 100%;
+    padding: var(--spacing-48) var(--spacing-24);
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-12);
+    border-radius: var(--radius-8);
+    background: var(--color-semantic-background-primary);
+}
+
+.text-block-strong-emphasis-text {
+    text-align: center;
+}
+
+.text-block-quote-container {
+    display: flex;
+    width: 100%;
+    padding: var(--spacing-12) var(--spacing-16);
+    align-items: center;
+    gap: var(--spacing-12);
+    border-radius: var(--radius-8);
+    background: var(--color-semantic-background-primary);
+}
+
+.text-block-quote-decoration {
+    color: var(--color-semantic-text-accent);
+}
+
+.text-block-finding-container {
+    display: flex;
+    width: 100%;
+    padding: var(--spacing-12) var(--spacing-16);
+    align-items: center;
+    gap: var(--spacing-12);
+    border-radius: var(--radius-8);
+    background: var(--color-semantic-background-primary);
+}
+
+.text-block-finding-decoration {
+    color: var(--color-semantic-text-accent);
+}

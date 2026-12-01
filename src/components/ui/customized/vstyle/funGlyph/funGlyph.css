@@ -1,0 +1,124 @@
+.fun-time-glyph {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -60%);
+    z-index: 1;
+    height: 20rem;
+}
+
+.fun-time-glyph svg {
+    display: block;
+    height: auto;
+}
+
+/* overall body */
+
+.glyph-head,
+.glyph-upperbody,
+.glyph-lowerbody {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.glyph-head {
+    top: 0;
+}
+
+.glyph-upperbody {
+    top: 38.5%;
+    z-index: 1;
+}
+
+.glyph-lowerbody {
+    top: 72.2%;
+}
+
+/* skin color */
+
+.fun-time-glyph .part1 {
+    fill: var(--part1-color);
+}
+
+.fun-time-glyph .part2 {
+    fill: var(--part2-color);
+}
+
+/* clothing category */
+
+.glyph-upperbody-outerwear {
+    top: 36%;
+}
+
+/* clothing pattern */
+
+.glyph-upperbody .clothing-fill {
+    fill: var(--clothing-fill);
+}
+
+/* neckline shape */
+
+.glyph-neckline {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.glyph-neckline-0 {
+    top: 37.2%;
+}
+
+.glyph-neckline-1 {
+    top: 38.5%;
+}
+
+.glyph-neckline-2 {
+    top: 38.5%;
+}
+
+/* accessory */
+
+.glyph-accessory {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+}
+
+.glyph-accessory-0.glyph-accessory-male {
+    top: -3.7%;
+}
+
+.glyph-accessory-0.glyph-accessory-female {
+    top: 0;
+}
+
+.glyph-accessory-1.glyph-accessory-male {
+    top: 16%;
+}
+
+.glyph-accessory-1.glyph-accessory-female {
+    top: 21%;
+}
+
+.glyph-accessory-2 {
+    top: 35%;
+    z-index: 5;
+}
+
+.glyph-accessory-3 {
+    top: 37%;
+    z-index: 4;
+}
+
+/* clothing color */
+
+.glyph-upperbody .clothing-left {
+    fill: var(--clothing-left);
+}
+
+.glyph-upperbody .clothing-right {
+    fill: var(--clothing-right);
+}

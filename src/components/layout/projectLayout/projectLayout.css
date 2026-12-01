@@ -1,0 +1,14 @@
+/* Page Container */
+.page-container {
+    width: 100%;
+    max-width: 80rem;
+    padding: 0 var(--spacing-48);
+    margin: 0 auto;
+}
+
+/* 1px invisible trigger positioned before the Overview section.
+   Used by IntersectionObserver to detect when Overview reaches
+   36px from the top of the viewport and toggle the sticky header. */
+.overview-sentinel {
+    height: 1px;
+}

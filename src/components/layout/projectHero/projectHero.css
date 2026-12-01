@@ -1,0 +1,14 @@
+.project-hero-container {
+    display: flex;
+    width: 100%;
+    padding: var(--spacing-24) 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-hero-image {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-20);
+}

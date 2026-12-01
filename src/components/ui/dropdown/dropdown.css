@@ -1,0 +1,104 @@
+.dropdown-container {
+    position: relative;
+}
+
+/* trigger */
+
+.dropdown-trigger {
+    display: flex;
+    width: 9.25rem;
+    height: var(--size-40);
+    padding: var(--spacing-8) var(--spacing-12) var(--spacing-8) var(--spacing-16);
+    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-12);
+    border-radius: var(--radius-8);
+    border: var(--size-1) solid var(--color-component-button-secondary-border);
+    background: none;
+    cursor: pointer;
+}
+
+.dropdown-trigger-text {
+    flex: 1 0 0;
+    color: var(--color-component-button-secondary-text);
+    text-align: center;
+}
+
+.dropdown-trigger svg {
+    width: var(--size-24);
+    height: var(--size-24);
+    color: var(--color-component-button-secondary-text);
+}
+
+.dropdown-trigger:hover {
+    background: var(--color-component-button-secondary-background-hover);
+}
+
+.dropdown-trigger:focus {
+    outline: var(--size-4) solid var(--color-component-button-secondary-focus);
+}
+
+.dropdown-trigger.open {
+    border: var(--size-1) solid var(--color-component-button-secondary-active-border);
+}
+
+.dropdown-trigger.open .dropdown-trigger-text {
+    color: var(--color-component-button-secondary-active-text);
+}
+
+.dropdown-trigger.open svg {
+    color: var(--color-component-button-secondary-active-text);
+}
+
+/* menu item */
+
+.dropdown-menu-item {
+    display: flex;
+    width: 100%;
+    padding: var(--spacing-8) var(--spacing-12);
+    align-items: center;
+    gap: var(--spacing-8);
+    border-radius: var(--radius-4);
+    color: var(--color-component-menu-item-text);
+    cursor: pointer;
+}
+
+.dropdown-menu-item span {
+    width: 100%;
+}
+
+.dropdown-check {
+    width: var(--size-24);
+    height: var(--size-24);
+}
+
+.dropdown-menu-item:hover {
+    background: var(--color-component-menu-item-background-hover);
+}
+
+.dropdown-menu-item.selected {
+    color: var(--color-component-menu-item-active-text);
+}
+
+.dropdown-menu-item:focus {
+    outline: var(--size-1) solid var(--color-component-menu-item-focus);
+}
+
+/* menu container */
+
+.dropdown-menu {
+    display: flex;
+    width: 15rem;
+    padding: var(--spacing-12);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-4);
+    border-radius: var(--radius-8);
+    background: var(--color-component-menu-background);
+    box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(5px);
+    position: absolute;
+    top: calc(100% + var(--spacing-8));
+    right: 0;
+    z-index: 9999;
+}

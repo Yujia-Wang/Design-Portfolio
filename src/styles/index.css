@@ -1,0 +1,102 @@
+@import './tokens.css';
+
+body {
+    background-color: var(--color-semantic-background-tertiary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+}
+
+h1, h2, h3, p, ul {
+    margin: 0;
+}
+
+p {
+    font-family: var(--body-fontfamily);
+    font-weight: var(--body-fontweight);
+    line-height: var(--body-lineheight);
+    font-size: var(--body-fontsize);
+    color: var(--color-semantic-text-primary);
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Font Styles */
+.heading-1 {
+    font-family: var(--heading-1-fontfamily);
+    font-weight: var(--heading-1-fontweight);
+    line-height: var(--heading-1-lineheight);
+    font-size: var(--heading-1-fontsize);
+}
+
+.heading-2 {
+    font-family: var(--heading-2-fontfamily);
+    font-weight: var(--heading-2-fontweight);
+    line-height: var(--heading-2-lineheight);
+    font-size: var(--heading-2-fontsize);
+}
+
+.heading-3 {
+    font-family: var(--heading-3-fontfamily);
+    font-weight: var(--heading-3-fontweight);
+    line-height: var(--heading-3-lineheight);
+    font-size: var(--heading-3-fontsize);
+}
+
+.body {
+    font-family: var(--body-fontfamily);
+    font-weight: var(--body-fontweight);
+    line-height: var(--body-lineheight);
+    font-size: var(--body-fontsize);
+}
+
+.body-medium {
+    font-family: var(--body-medium-fontfamily);
+    font-weight: var(--body-medium-fontweight);
+    line-height: var(--body-medium-lineheight);
+    font-size: var(--body-medium-fontsize);
+}
+
+.body-semibold {
+    font-family: var(--body-semi-bold-fontfamily);
+    font-weight: var(--body-semi-bold-fontweight);
+    line-height: var(--body-semi-bold-lineheight);
+    font-size: var(--body-semi-bold-fontsize);
+}
+
+.body-bold {
+    font-family: var(--body-bold-fontfamily);
+    font-weight: var(--body-bold-fontweight);
+    line-height: var(--body-bold-lineheight);
+    font-size: var(--body-bold-fontsize);
+}
+
+.label {
+    font-family: var(--label-fontfamily);
+    font-weight: var(--label-fontweight);
+    line-height: var(--label-lineheight);
+    font-size: var(--label-fontsize);
+}
+
+.caption {
+    font-family: var(--caption-fontfamily);
+    font-weight: var(--caption-fontweight);
+    line-height: var(--caption-lineheight);
+    font-size: var(--caption-fontsize);
+}
+
+.caption-semibold {
+    font-family: var(--caption-semi-bold-fontfamily);
+    font-weight: var(--caption-semi-bold-fontweight);
+    line-height: var(--caption-semi-bold-lineheight);
+    font-size: var(--caption-semi-bold-fontsize);
+}
+
+/* Include padding and border in element dimensions */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}

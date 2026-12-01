@@ -1,0 +1,12 @@
+.project-subsection-container {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: var(--spacing-24);
+}
+
+.project-subsection-title {
+    color: var(--color-semantic-text-primary);
+}

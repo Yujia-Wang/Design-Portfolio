@@ -1,0 +1,46 @@
+.project-sticky-header-wrapper {
+    width: 100%;
+    max-width: 80rem;
+    padding: var(--spacing-12) var(--spacing-48) 0 var(--spacing-48);
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    background: var(--color-semantic-background-tertiary);
+}
+
+.project-sticky-header-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 100%;
+    padding: var(--spacing-20) var(--spacing-48);
+    align-items: center;
+    border-radius: var(--radius-20) var(--radius-20) 0 0;
+    border-bottom: 1px solid var(--color-semantic-border-accent);
+    background: var(--color-semantic-background-secondary);
+    transition:
+        border-radius 300ms ease,
+        border-bottom-color 300ms ease;
+}
+
+.project-sticky-header-container.at-section-gap {
+    border-radius: var(--radius-20);
+    border-bottom-color: transparent;
+}
+
+.project-sticky-header-left {
+    justify-self: start;
+}
+
+.project-sticky-header-center {
+    justify-self: center;
+}
+
+.project-sticky-header-right {
+    justify-self: end;
+}
+
+.project-sticky-header-title {
+    color: var(--color-semantic-text-primary);
+}

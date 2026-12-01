@@ -1,0 +1,17 @@
+.project-prototype-container {
+    display: flex;
+    width: 100%;
+    padding: var(--spacing-48);
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-48);
+    align-self: stretch;
+}
+
+.project-prototype-image {
+    height: auto;
+}
+
+.project-prototype-button {
+    cursor: pointer;
+}

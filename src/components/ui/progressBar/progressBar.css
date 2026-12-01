@@ -1,0 +1,19 @@
+.progress-bar {
+    display: flex;
+    gap: var(--spacing-8);
+    width: 100%;
+}
+
+.progress-bar-segment {
+    flex: 1;
+    height: var(--size-8);
+    background-color: var(--color-component-progress-bar-background);
+    border-radius: var(--radius-100);
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background-color: var(--color-component-progress-bar-indicator);
+    border-radius: var(--radius-100);
+}
