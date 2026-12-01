@@ -6,7 +6,7 @@ import FoodEx from "./pages/foodex";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Design-Portfolio">
       <Routes>
         <Route path="/" element={<Home />} />
 
